@@ -8,7 +8,7 @@ LFLibrary 是面向 **A Dance of Fire and Ice 3.3.1** 的 UnityModManager（UMM�
 
 目标是保留原版谱面加载、选择和进入关卡流程，同时提供搜索、来源筛选、排序、收藏、个人标签、网格/转盘布局、谱面预览、简介、图标、文件夹、开始游玩、主题色和中英日韩界面语言。
 
-项目当前没有 Git 仓库。`backups/` 是有意保留的历史快照，不能用清理命令删除。
+项目已纳入 Git，远端为 `https://github.com/LingFengZZZ/adofai-LFLibrary`（默认分支 `main`）。入库内容为 `src/`、`tests/`、`assets/`、`dist/` 发布包与本文档；`build/`、`backups/`、`GamePath.local.txt` 由 `.gitignore` 排除。`backups/` 是有意保留的历史快照，不能用清理命令删除。
 
 ## 2. 当前版本和环境
 
@@ -104,7 +104,7 @@ LFLibrary 是面向 **A Dance of Fire and Ice 3.3.1** 的 UnityModManager（UMM�
 
 1. 当前工作目录是 `E:\ADOFAI\ADOFAILEVELMOD`，或使用你自己的绝对路径替换本文示例。
 2. `Info.json`、`README.md` 和源码版本是否一致。
-3. 是否有未记录的用户修改。项目没有 Git，不能用 `git reset` 或 `git checkout --` 试图清理。
+3. 是否有未记录的用户修改。仓库已有 Git 历史，`git status` 应干净；本地 `backups/` 仍未入库，清理快照前先确认提交确实推送到了远端。
 4. 游戏是否正在运行。运行时不要执行 `-Install`，否则旧 DLL 可能被占用。
 5. 游戏依赖是否存在：`Assembly-CSharp.dll`、`UnityEngine.UI.dll`、`UnityModManager\UnityModManager.dll` 和 `UnityModManager\0Harmony.dll`。
 6. 修改前是否创建了新的 `backups\before-功能名-时间戳` 快照。

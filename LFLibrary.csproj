@@ -1,0 +1,20 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net472</TargetFramework>
+    <LangVersion>5</LangVersion>
+    <AssemblyName>LFLibrary</AssemblyName>
+    <RootNamespace>LFLibrary</RootNamespace>
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+    <GamePath Condition="'$(GamePath)' == ''">$(ADOFAI_GAME_PATH)</GamePath>
+    <ManagedPath>$(GamePath)\A Dance of Fire and Ice_Data\Managed</ManagedPath>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="src\*.cs" />
+    <Reference Include="$(ManagedPath)\*.dll"><Private>false</Private></Reference>
+    <Reference Include="UnityModManager"><HintPath>$(ManagedPath)\UnityModManager\UnityModManager.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="0Harmony"><HintPath>$(ManagedPath)\UnityModManager\0Harmony.dll</HintPath><Private>false</Private></Reference>
+  </ItemGroup>
+  <Target Name="CheckGame" BeforeTargets="ResolveReferences">
+    <Error Condition="!Exists('$(ManagedPath)\Assembly-CSharp.dll')" Text="Set GamePath or ADOFAI_GAME_PATH to the game install directory." />
+  </Target>
+</Project>

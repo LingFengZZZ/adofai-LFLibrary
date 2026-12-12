@@ -1,0 +1,6 @@
+/bin/
+/obj/
+/build/
+/backups/
+*.user
+GamePath.local.txt

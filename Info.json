@@ -1,0 +1,10 @@
+{
+  "Id": "LFLibrary",
+  "DisplayName": "LFLibrary",
+  "Author": "LFLibrary",
+  "Version": "0.12.2",
+  "ManagerVersion": "0.32.0",
+  "GameVersion": "3.4.0",
+  "AssemblyName": "LFLibrary.dll",
+  "EntryMethod": "LFLibrary.Main.Load"
+}
